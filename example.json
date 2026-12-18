@@ -1,0 +1,29 @@
+[
+  {
+    "index": 2,
+    "vendor": "A",
+    "unseen": false,
+    "median_multiple": 25.77,
+    "weekend": true,
+    "new_bank": true,
+    "score": 0.0910782688562004
+  },
+  {
+    "index": 1,
+    "vendor": "B",
+    "unseen": false,
+    "median_multiple": 0.91,
+    "weekend": false,
+    "new_bank": false,
+    "score": -0.26397439381503757
+  },
+  {
+    "index": 0,
+    "vendor": "A",
+    "unseen": false,
+    "median_multiple": 1.03,
+    "weekend": false,
+    "new_bank": false,
+    "score": -0.2833782348401385
+  }
+]
